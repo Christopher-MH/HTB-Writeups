@@ -12,16 +12,17 @@ I am committed to start creating a structured collection of HackTheBox writeups 
 
 ## Profile
 Total Machines Pwned:
+- Easy (5)
+- Medium (0)
+- Hard (0)
+
+Total Challenges Solved:
 - Easy (3)
 - Medium (0)
 - Hard (0)
 
-
-
 ## General Methodology
 1. Reconnaissance
-Information gathering on the website for attack surfaces and potential vulnerabilities
-
 2. Enumeration
 3. Exploitation/Initial Access/Foothold
 4. Privilege Escalation

@@ -13,7 +13,7 @@ I am committed to start creating a structured collection of HackTheBox writeups 
 ## Profile
 Total Machines Pwned:
 - Easy (5)
-- Medium (0)
+- Medium (1)
 - Hard (0)
 
 Total Challenges Solved:
